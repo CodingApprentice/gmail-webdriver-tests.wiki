@@ -1,10 +1,9 @@
-# gmail-webdriver-tests
-Java webdriver tests
-
-# # Develop Web UI Automation Test Framework
+# Develop Web UI Automation Test Framework
 
 1) Install Java JDK to default location on windows PC. Once installed check that it is correctly installed by checking the java version. In command prompt enter: java -version. Add JAVA_HOME variable and path to the installation directory e.g. Variable Name: JAVA_HOME, Variable Value: C:\Program Files\Java\jdk1.7.0_79
+
 2) Install IntelliJ Community Edition on windows PC
+
 3) Install MAVEN - Download binary ZIP and follow installation instruction on MAVEN Apache website. Basically unzip to a location on your PC e.g. C:\Program Files\Apache Software Foundation\apache-maven-3.3.9. Then add MAVENS bin directory to your user PATH environment variable e.g Variable Name: PATH, Variable Value: C:\Program Files\Apache Software Foundation\apache-maven-3.3.9\bin. Then in the check that it is correctly installed by checking the Maven version. In command prompt enter: mvn --version 
 4) Install Git to default location on windows PC. Once installed check that it is correctly installed by checking the version.  In command prompt enter: git --version 
 5) Create a BitBucket or GitHub account. Then create an empty repository 
