@@ -16,6 +16,7 @@
 
 8) Open IntelliJ and the project pom.xml. In there add the dependencies for selenium and junit as below:
 
+```java
 `    <dependencies>`
             `<dependency>`
                 `<groupId>org.seleniumhq.selenium</groupId>`
@@ -28,6 +29,7 @@
                 `<version>4.12</version>`
             `</dependency>`
     `</dependencies>`
+```
 
 9) In the Test>Java folder create a java class file ending in the word "Test"
 
