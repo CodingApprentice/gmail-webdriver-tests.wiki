@@ -5,10 +5,15 @@
 2) Install IntelliJ Community Edition on windows PC
 
 3) Install MAVEN - Download binary ZIP and follow installation instruction on MAVEN Apache website. Basically unzip to a location on your PC e.g. C:\Program Files\Apache Software Foundation\apache-maven-3.3.9. Then add MAVENS bin directory to your user PATH environment variable e.g Variable Name: PATH, Variable Value: C:\Program Files\Apache Software Foundation\apache-maven-3.3.9\bin. Then in the check that it is correctly installed by checking the Maven version. In command prompt enter: mvn --version 
+
 4) Install Git to default location on windows PC. Once installed check that it is correctly installed by checking the version.  In command prompt enter: git --version 
+
 5) Create a BitBucket or GitHub account. Then create an empty repository 
+
 6) On your PC open the command prompt to clone the git repository to your local PC. First naviagte to the folder that you want to create the local repo into. Then type: git clone "URL that appears in bitbucket or GitHub site for your repo". (Enter your password) This will create a copy in the directory you have chosen.
+
 7) Install Firefox to default location on windows PC. In the Firefox setting chnage it so that it doesn't update automatically. Search for the Firebug and Firepath plugins and install them.
+
 8) Open IntelliJ and the project pom.xml. In there add the dependencies for selenium and junit as below:
 
  ` <dependencies>`
@@ -23,7 +28,9 @@
             `<version>4.12</version>`
         `</dependency>`
   `</dependencies>`
+
 9) In the Test>Java folder create a java class file ending in the word "Test"
+
 10) To enable the ability to run the same tests against different browsers add a "@Before" annotation and then a method as below:
 `@Before`
     `public void setDriver(){`
@@ -42,11 +49,14 @@
             `driver = new FirefoxDriver();`
         `}`
     `}`
+
 11) To create a junit test add the "@Test" decorator/annotation and then enter a method under this e.g.:
 `@Test`
     `public void gmailLoginShouldBeSuccessful(){`
     `}`
+
 12) Identify functional requirements for the AUT/SUT and perform a manual test run to help create your automated tests to be able to create the automation steps
+
 13) Create class files for each of the pages that make up the AUT/SUT e.g.
 `public class SignInPage {`
     `WebDriverWait wait;`
@@ -115,9 +125,13 @@ You should also add an @After annotation where you can create a method to close 
 *.DS_Store*
 gmail-webdriver-tests.iml
 *target*
+
 17) Save the .gitgnore file and return to the command prompt. Type "git status" again to see only the files that need to be added to the remote BitBucket/GitHub repo
+
 18) Type "git add ." to add the files to track. (The file names should turn from red to green)
+
 19) Type "git commit -m "and enter your commit message here" ". this will add yor files to the git staging area
+
 20) Create a BitBucket or GitHub Repo and enter the following:
 "git remote add origin https:\\user@bitbucket.org/username/projectname.git"
 "git push -u origin --all" This pushes up the repo and it's refs for the first time
@@ -175,6 +189,7 @@ One additional step is to add prfiles into the pom.xml for the project e.g:
             `</build>`
         `</profile>`
     `</profiles>`
+
 21) To test the categories in the command prompt Type "mvn -P All clean test" (Replace All with Critical or Major epending on the tests you want to run)
 
 22) You can also generate a test report, to do this in the pom.xml file add the following:
