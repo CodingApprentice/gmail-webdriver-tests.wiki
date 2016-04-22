@@ -16,7 +16,8 @@
 
 8) Open IntelliJ and the project pom.xml. In there add the dependencies for selenium and junit as below:
 
- ` <dependencies>`
+{code}
+`<dependencies>`
         `<dependency>`
             `<groupId>org.seleniumhq.selenium</groupId>`
             `<artifactId>selenium-java</artifactId>`
@@ -27,8 +28,8 @@
             `<artifactId>junit</artifactId>`
             `<version>4.12</version>`
         `</dependency>`
-  `</dependencies>`
-
+`</dependencies>`
+{code}
 9) In the Test>Java folder create a java class file ending in the word "Test"
 
 10) To enable the ability to run the same tests against different browsers add a "@Before" annotation and then a method as below:
