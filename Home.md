@@ -139,7 +139,7 @@ gmail-webdriver-tests.iml
 
 If you get any errors here - make sure you document how you resolved them here for next time
 
-20) Now we can categorise the test case using junit categories. You may want to do this so that you can run just a subset of your test cases e.g. P1, P2, Smoke Tests. For example to do this for a Critical category, then above the @Test annotation add a @Category({Critical.class}). The critical word will appear in red and you will ned to create this as an interface (You can create a categories folder to add these interfaces to). In the interface class file add a @RunWith(Categories.class) annotation and then a @Categories.IncludeCategory({Critical.class})
+21) Now we can categorise the test case using junit categories. You may want to do this so that you can run just a subset of your test cases e.g. P1, P2, Smoke Tests. For example to do this for a Critical category, then above the @Test annotation add a @Category({Critical.class}). The critical word will appear in red and you will ned to create this as an interface (You can create a categories folder to add these interfaces to). In the interface class file add a @RunWith(Categories.class) annotation and then a @Categories.IncludeCategory({Critical.class})
 
 One additional step is to add prfiles into the pom.xml for the project e.g:
 `<profiles>`
@@ -190,9 +190,9 @@ One additional step is to add prfiles into the pom.xml for the project e.g:
         `</profile>`
     `</profiles>`
 
-21) To test the categories in the command prompt Type "mvn -P All clean test" (Replace All with Critical or Major epending on the tests you want to run)
+22) To test the categories in the command prompt Type "mvn -P All clean test" (Replace All with Critical or Major epending on the tests you want to run)
 
-22) You can also generate a test report, to do this in the pom.xml file add the following:
+23) You can also generate a test report, to do this in the pom.xml file add the following:
 `<reporting>`
         `<plugins>`
             `<plugin>`
@@ -211,9 +211,9 @@ One additional step is to add prfiles into the pom.xml for the project e.g:
         `</plugins>`
     `</reporting>`
     
-  23) To test the report is produced on the command prompt type: "mvn clean test site". Once the command is finished navigate to the project folder>target>site and open the surefire-report.html file, this should display the results of the test runs
+  24) To test the report is produced on the command prompt type: "mvn clean test site". Once the command is finished navigate to the project folder>target>site and open the surefire-report.html file, this should display the results of the test runs
   
-  24) To integrating with Jenkins and have a CI server running on windows, you need to install the Jenkins windows installer. Once done and you have the application open at localhost, you can go ahead an create a job as follows:
+  25) To integrating with Jenkins and have a CI server running on windows, you need to install the Jenkins windows installer. Once done and you have the application open at localhost, you can go ahead an create a job as follows:
   - Click New Item
   - Type Item Name
   - Choose Maven Project (Under Manage Jenkins>Manage Plugins you can install the MAVEN Integration plugin for Jenkins)
